@@ -1,3 +1,18 @@
+/* 1. variabel */
+:root {
+    --primary-color :#008080;
+    --primary-dark :#005a5A;
+    --secondary-color :#1A252C;
+    --accent-color :#FF9800;
+    --bg-light :#F4F7F6;
+    --white :#FFFFFF;
+    --text-muted :#666666;
+    --border-color :#E0E0E0;
+    --shadow-soft:0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.25);
+    --transition-fast: all 0.3s ease;
+
+}
 /* 2. CSS RESET */
 * {
     margin: 0;
