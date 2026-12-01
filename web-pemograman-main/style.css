@@ -258,7 +258,7 @@ footer {
 }
 
 /*1. Wadah Dua Kolom (Layout Form & Info Studio)*/
-.contact-wrapper{
+.contact-wrapper {
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
@@ -314,6 +314,7 @@ footer {
 .form-group input[type="email"] ,
 .form-group input[type="tel"] ,
 .form-group input[type="date"] ,
+.form-group input[type="url"] ,
 .form-group select,
 .form-group textarea {
     width: 100%;
